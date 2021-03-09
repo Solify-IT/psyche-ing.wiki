@@ -53,6 +53,12 @@ Para este proyecto utilizamos el stack de desarollo **PERN**.
 
 En el siguiente diagrama se puede visualizar la interaccion que existe entre cada uno de los componentes que integran este stack de tecnologias.
 
-
-
 ![](https://i.imgur.com/6OSVglL.png)
+
+
+# Frontend
+Adicionalmente, desde frontend utilizaremos las siguientes librerias de JavaScript:
+* DataTables
+* Chart.js
+
+Las anteriores se utilizaran para poder generar y visualizar estadisticas dinamicamente de los datos que provienen del backend.

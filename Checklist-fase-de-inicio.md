@@ -8,4 +8,5 @@
 - [ ] Asegurar el financiamiento
 - [x] Formar el ambiente de trabajo
 - [x] Identificar riesgos
+- [ ] Prever requisitos
 - [ ] Desarrollar la estrategia inicial

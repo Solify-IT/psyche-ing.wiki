@@ -1,0 +1,1 @@
+# Estrategia técnica inicial

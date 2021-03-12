@@ -12,12 +12,13 @@ El manual tendrá enlaces a otras secciones de la wiki relacionadas a la arquite
 Los atributos de calidad o requisitos no funcionas más importantes que deben ser cumplidos son:
 
 * Security
-
+  * Implementación de acceso basado en roles para que cada usuario del sistema tenga distintos privilegios de acuerdo a sus funciones y proteger la información privada de los pacientes.
 * Modifiability
-
+  * Facilidad de hacer cambios sin tener que dedicar mucho tiempo ni esfuerzo y a la vez teniendo una probabilidad muy baja de que estos cambios provocan un defecto.
 * Usability
-
+  * Permitir al usuario navegar por el sistema de una forma fácil de comprender, intuitiva y sencilla de recordar. 
 * Availability
+  * El sistema deberá estar disponible los 365 días del año, las 24 horas del día.
 
 ## Single Page Application
 
@@ -30,13 +31,13 @@ En la siguiente imagen se puede ver la comparacion:
 
 ### Ventajas
 * Rapido y responsivo
-* Permite guardar datos en cache. Estos datos pueden utilizarse si el usuario no tiene conexion o tiene una conexion lenta. Posteriormente, los datos locales son sincronizados ya que se restablece la conexion.
-* Puede mejora la experiencia de usuario.
-* Facilita el desarrollo y debugging.
+* Permite guardar datos en cache. Estos datos pueden utilizarse si el usuario no tiene conexion o tiene una conexion lenta. Posteriormente, los datos locales son sincronizados ya que se restablece la conexion
+* Puede mejora la experiencia de usuario
+* Facilita el desarrollo y debugging
 
 ### Desventajas
-* Debido a que solo se utilizaria una url de pagina normalmente es dificil que motores de busqueda como Google encuentran paginas asi. En el caso de PSYCHE-ING, esto no nos afecta ya que su uso sera interno y no publico. 
-* Como solo se guarda una pagina en el historial del navegador, si el usuario le da retroceder al navegador no volveria al "estado" anterior de la aplicacion. Existen formas de solucionar este problema, pero si no se hace puede afectar en la usabilidad y en la experiencia de usuario.
+* Debido a que solo se utilizaria una url de pagina normalmente es dificil que motores de busqueda como Google encuentran paginas asi. En el caso de PSYCHE-ING, esto no nos afecta ya que su uso sera interno y no publico
+* Como solo se guarda una pagina en el historial del navegador, si el usuario le da retroceder al navegador no volveria al "estado" anterior de la aplicacion. Existen formas de solucionar este problema, pero si no se hace puede afectar en la usabilidad y en la experiencia de usuario
 * Mas susceptible a Cross-Site Scripting (XSS) attacks
 * Requiere de JavaScript activado
 

@@ -18,7 +18,8 @@ Los atributos de calidad o requisitos no funcionas más importantes que deben se
 * Usability
   * Permitir al usuario navegar por el sistema de una forma fácil de comprender, intuitiva y sencilla de recordar. 
 * Availability
-  * El sistema deberá estar disponible los 365 días del año, las 24 horas del día.
+  * El sistema deberá estar disponible en la gran mayoria del año. Se debera implementar mecanismos que pueda restablecer el servicio en el caso de que el ambiente de produccion llegara a fallar.
+  * En el caso de tener una conexion no estable debera poder utilizar datos guardados en cache para seguir operando mientras se restablece la conexion.
 
 ## Single Page Application
 
@@ -43,6 +44,14 @@ En la siguiente imagen se puede ver la comparacion:
 
 ### ¿Cual se usara?
 Haciendo esta comparativa y analizando los atributos de calidad necesarios para este sistema, **se ha decidido utilizar Single Page Application** ya que esta cumple con los atributos de Usability y Modifiability. El unico atributo que puede ser afectado por esta decision es Security. Para esto, es sumamente importante tener validaciones desde el lado del servidor.
+
+
+## Technology Stack
+
+El stack tecnologico que se utilizara actualmente en detalle se puede encontrar en la siguiente pagina:
+
+[PSYCHE-ING Technology Stack](https://github.com/Solify-IT/psyche-ing/wiki/Technology-Stack)
+
 
 ## Referencias
 [A Comparison of Single-Page and Multi-Page Applications](https://dzone.com/articles/the-comparison-of-single-page-and-multi-page-appli)

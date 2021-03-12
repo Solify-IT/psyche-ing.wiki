@@ -16,3 +16,32 @@ Los atributos de calidad o requisitos no funcionas más importantes que deben se
 * Modifiability
 
 * Usability
+
+* Availability
+
+## Single Page Application
+
+La estrategia inicial era diseñar el sistema de una manera tradicional, utilizando una "multiple-page application". Esto es una aplicacion que divide el sistema en "paginas" y realiza una peticion completa en cada una.
+
+Sin embargo, se ha hecho una tendencia utilizar "Single Page Applications". Estas son aplicaciones en las que solo se carga una seccion utilizando maneras de comunicacion asincronas como AJAX. De esta forma, en vez de cambiar de "pagina" se cambia de "vista" y no es necesario hacer una peticion completa de nuevo ya que solo se cargaria la seccion que cambia.
+
+En la siguiente imagen se puede ver la comparacion:
+![](https://dzone.com/storage/temp/13596577-traditional-and-spa.jpg)
+
+### Ventajas
+* Rapido y responsivo
+* Permite guardar datos en cache. Estos datos pueden utilizarse si el usuario no tiene conexion o tiene una conexion lenta. Posteriormente, los datos locales son sincronizados ya que se restablece la conexion.
+* Puede mejora la experiencia de usuario.
+* Facilita el desarrollo y debugging.
+
+### Desventajas
+* Debido a que solo se utilizaria una url de pagina normalmente es dificil que motores de busqueda como Google encuentran paginas asi. En el caso de PSYCHE-ING, esto no nos afecta ya que su uso sera interno y no publico. 
+* Como solo se guarda una pagina en el historial del navegador, si el usuario le da retroceder al navegador no volveria al "estado" anterior de la aplicacion. Existen formas de solucionar este problema, pero si no se hace puede afectar en la usabilidad y en la experiencia de usuario.
+* Mas susceptible a Cross-Site Scripting (XSS) attacks
+* Requiere de JavaScript activado
+
+### ¿Cual se usara?
+Haciendo esta comparativa y analizando los atributos de calidad necesarios para este sistema, **se ha decidido utilizar Single Page Application** ya que esta cumple con los atributos de Usability y Modifiability. El unico atributo que puede ser afectado por esta decision es Security. Para esto, es sumamente importante tener validaciones desde el lado del servidor.
+
+## Referencias
+[A Comparison of Single-Page and Multi-Page Applications](https://dzone.com/articles/the-comparison-of-single-page-and-multi-page-appli)

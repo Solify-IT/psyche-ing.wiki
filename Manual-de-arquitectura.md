@@ -21,6 +21,13 @@ Los atributos de calidad o requisitos no funcionas más importantes que deben se
   * El sistema deberá estar disponible en la gran mayoria del año. Se debera implementar mecanismos que pueda restablecer el servicio en el caso de que el ambiente de produccion llegara a fallar.
   * En el caso de tener una conexion no estable debera poder utilizar datos guardados en cache para seguir operando mientras se restablece la conexion.
 
+
+## Backend
+
+Para la arquitectura de backend o del lado del servidor de este sistema se utilizara el patron de arquitectura de capas "Clean Architecture" por Robert C. Martin. Se recomienda leer sobre esto en el siguiente articulo: 
+
+[Clean Coder Blog - The Clean Architecture](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
+
 ## Single Page Application
 
 La estrategia inicial era diseñar el sistema de una manera tradicional, utilizando una "multiple-page application". Esto es una aplicacion que divide el sistema en "paginas" y realiza una peticion completa en cada una.

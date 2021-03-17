@@ -28,7 +28,32 @@ Para la arquitectura de backend o del lado del servidor de este sistema se utili
 
 [Clean Coder Blog - The Clean Architecture](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
 
-## Single Page Application
+
+La estructura de directories del proyecto seguira la siguiente estructura:
+
+![](https://i.imgur.com/O2zuQAj.png)
+
+Donde las capas represantas por diferentes arriba a abajo son:
+* Capa 4: En esta capa estan todos los "detalles" remplazables. Como todo lo correspondiente a la base de datos y el framework que se utilizaria.
+* Capa 3: Convierte los datos entre la capa 4 y capa 2 + capa 3 de la forma mas conveniente. Ninguna capa abajo de esta debe conocer nada sobre la base de datos.
+* Capa 2: Contiene reglas de negocio especificas de la aplicacion. Encapsula e implementa los casos de uso del sistema. Esta capa no debe ser afectada por la base de datos, el UI, o el framework.
+* Capa 1: Contiente reglas de negocio de la empresa. En esta capa, se encontraran entidades que pueden ser objetos o estructuras de datos con funciones. Son los menos probables de cambiar cuando algo externo cambia.
+
+
+
+### Controllers y Presenters
+En la capa 3, se convertiran los datos de la forma mas conveniente utilizando el siguiente pipe:
+
+![](https://i.imgur.com/cPAJiOT.png)
+
+
+Para ver esto mas a detalle, se recomienda leer el siguiente articulo de controllers y presenters en Clean Architecture: 
+
+[Implementing Clean Architecture - Of controllers and presenters](http://www.plainionist.net/Implementing-Clean-Architecture-Controller-Presenter/)
+
+
+## Frontend
+### Single Page Application
 
 La estrategia inicial era diseñar el sistema de una manera tradicional, utilizando una "multiple-page application". Esto es una aplicacion que divide el sistema en "paginas" y realiza una peticion completa en cada una.
 
@@ -37,20 +62,24 @@ Sin embargo, se ha hecho una tendencia utilizar "Single Page Applications". Esta
 En la siguiente imagen se puede ver la comparacion:
 ![](https://dzone.com/storage/temp/13596577-traditional-and-spa.jpg)
 
-### Ventajas
+#### Ventajas
 * Rapido y responsivo
 * Permite guardar datos en cache. Estos datos pueden utilizarse si el usuario no tiene conexion o tiene una conexion lenta. Posteriormente, los datos locales son sincronizados ya que se restablece la conexion
 * Puede mejora la experiencia de usuario
 * Facilita el desarrollo y debugging
 
-### Desventajas
+#### Desventajas
 * Debido a que solo se utilizaria una url de pagina normalmente es dificil que motores de busqueda como Google encuentran paginas asi. En el caso de PSYCHE-ING, esto no nos afecta ya que su uso sera interno y no publico
 * Como solo se guarda una pagina en el historial del navegador, si el usuario le da retroceder al navegador no volveria al "estado" anterior de la aplicacion. Existen formas de solucionar este problema, pero si no se hace puede afectar en la usabilidad y en la experiencia de usuario
 * Mas susceptible a Cross-Site Scripting (XSS) attacks
 * Requiere de JavaScript activado
 
-### ¿Cual se usara?
+#### ¿Cual se usara?
 Haciendo esta comparativa y analizando los atributos de calidad necesarios para este sistema, **se ha decidido utilizar Single Page Application** ya que esta cumple con los atributos de Usability y Modifiability. El unico atributo que puede ser afectado por esta decision es Security. Para esto, es sumamente importante tener validaciones desde el lado del servidor.
+
+#### Arquitectura general con SPA
+
+![](https://i.imgur.com/WY4ANKP.png)
 
 
 ## Technology Stack
@@ -61,4 +90,8 @@ El stack tecnologico que se utilizara actualmente en detalle se puede encontrar 
 
 
 ## Referencias
+[Clean Coder Blog - The Clean Architecture](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
+
 [A Comparison of Single-Page and Multi-Page Applications](https://dzone.com/articles/the-comparison-of-single-page-and-multi-page-appli)
+
+[Implementing Clean Architecture - Of controllers and presenters](http://www.plainionist.net/Implementing-Clean-Architecture-Controller-Presenter/)

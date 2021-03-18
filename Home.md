@@ -12,7 +12,7 @@ Sistema de gestión para la administración de consultorios e información centr
 * Ser una organización vista por instituciones gubernamentales y sociales para la continua recolección de recursos económicos y apoyos en proyectos y/o campañas.
 * Ser una fuente confiable para la consulta de datos y tendencias en la salud mental de los Mexicanos. 
 * Garantizar y otorgar los recursos necesarios para cada paciente
-Aumentar el número de pacientes que terminan su tratamiento exitosamente.
+* Aumentar el número de pacientes que terminan su tratamiento exitosamente.
 
 
 # Identidad del equipo

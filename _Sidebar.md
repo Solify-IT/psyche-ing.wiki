@@ -9,7 +9,7 @@
 * [Riesgos](https://github.com/Solify-IT/psyche-ing/wiki/Riesgos)
 
 ## Fase de Construcción
-* [WBS] (https://drive.google.com/drive/u/0/folders/1QJWwuHFFZN95OGFPHDVkDxpKIG3Lo-iG)
+* [WBS](https://drive.google.com/drive/u/0/folders/1QJWwuHFFZN95OGFPHDVkDxpKIG3Lo-iG)
 * [Control y seguimiento de proyecto PSYQUE-ING](https://docs.google.com/spreadsheets/d/10LpvPPIQ70SVMhdlm81NXR1MyAGVCA2sM30MgSEinqA/edit#gid=1653699226)
 
 ## Arquitectura

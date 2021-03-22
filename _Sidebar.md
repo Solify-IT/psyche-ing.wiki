@@ -1,6 +1,6 @@
 # Wiki
 * [Home](https://github.com/Solify-IT/psyche/wiki)
-
+* [Forma de trabajo](https://github.com/Solify-IT/psyche-ing/wiki/Forma-de-trabajo)
 ## Fase de Inicio
 * [Checklist fase de inicio](https://github.com/Solify-IT/psyche-ing/wiki/Checklist-fase-de-inicio)
 * [Estrategia técnica inicial](https://github.com/Solify-IT/psyche-ing/wiki/Estrategia-t%C3%A9cnica-inicial)

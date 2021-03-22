@@ -12,10 +12,10 @@ En la siguiente liga podrá acceder a nuestro borrador de WBS. Esta herramienta 
 
 
 ## Juntas diarias de coordinación
-Las juntas de coordinación se harán de lunes a viernes a una hora definida por semana. Esta junta solo tomará 10 minutos y cada miembro del equipo debe responder las siguientes preguntas:
-* Que hice?
-* Que haré?
-* Que impedimentos tengo
+Las juntas de coordinación se harán de lunes a viernes a las 11 AM. Esta junta solo tomará 10 minutos y cada miembro del equipo debe responder las siguientes preguntas:
+* ¿Qué hice?
+* ¿Qué haré?
+* ¿Qué impedimentos tengo?
 
 
 ## Juntas de trabajo

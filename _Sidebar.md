@@ -12,3 +12,6 @@
 
 * [Technology Stack](https://github.com/Solify-IT/psyche/wiki/Technology-Stack)
 * [Manual de arquitectura](https://github.com/Solify-IT/psyche-ing/wiki/Manual-de-arquitectura)
+
+## Medición de tiempos
+* [Reportes de medición de tiempos](https://drive.google.com/drive/u/0/folders/1x5GSr0rT1fAm1reE_fIjpbIv7zC9EXCa)

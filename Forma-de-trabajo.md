@@ -19,4 +19,4 @@ Las juntas de coordinación se harán de lunes a viernes a las 11 AM. Esta junta
 
 
 ## Juntas de trabajo
-En las juntas de trabajo fuera de las juntas diarias de coordinación, se utilizara la técnica [Pomodoro](https://francescocirillo.com/pages/pomodoro-technique) para prevenir la fatiga y el estrés en los miembros del equipo. 
+En las juntas de trabajo fuera de las juntas diarias de coordinación, se utilizará la técnica [Pomodoro](https://francescocirillo.com/pages/pomodoro-technique) para prevenir la fatiga y el estrés en los miembros del equipo. Se trabaja por periodos de 25 minutos, seguido de un descanso de 5 o 15 minutos, según sea el caso.

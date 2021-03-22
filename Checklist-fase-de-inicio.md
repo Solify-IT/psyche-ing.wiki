@@ -9,4 +9,4 @@
 - [x] Formar el ambiente de trabajo
 - [x] Identificar riesgos
 - [x] Prever requisitos
-- [ ] Desarrollar la estrategia inicial
+- [x] Desarrollar la estrategia inicial

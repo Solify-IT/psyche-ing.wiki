@@ -8,6 +8,10 @@
 * [Definición inicial de requerimientos](https://docs.google.com/document/d/1L-iV79-QNYOumoJCyup9qN569yr97QwGFLj_LvuknPc/edit)
 * [Riesgos](https://github.com/Solify-IT/psyche-ing/wiki/Riesgos)
 
+## Fase de Construcción
+* [WBS]
+* [Control y seguimiento de proyecto PSYQUE-ING](https://docs.google.com/spreadsheets/d/10LpvPPIQ70SVMhdlm81NXR1MyAGVCA2sM30MgSEinqA/edit#gid=1653699226)
+
 ## Arquitectura
 
 * [Technology Stack](https://github.com/Solify-IT/psyche/wiki/Technology-Stack)

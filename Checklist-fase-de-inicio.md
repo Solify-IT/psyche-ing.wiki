@@ -3,10 +3,10 @@
 - [x] Desarrollar una visión común
 - [x] Alinear el proyecto con la dirección de la empresa
 - [x] Explorar el alcance inicial
-- [ ] Identificar la estrategia técnica inicial
+- [x] Identificar la estrategia técnica inicial
 - [x] Desarrollar el plan inicial de liberaciones
 - [ ] Asegurar el financiamiento
 - [x] Formar el ambiente de trabajo
 - [x] Identificar riesgos
-- [ ] Prever requisitos
+- [x] Prever requisitos
 - [ ] Desarrollar la estrategia inicial

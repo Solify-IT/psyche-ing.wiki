@@ -9,7 +9,7 @@ Para este proyecto utilizamos el stack de desarollo **PERN**.
 
 * PostgreSQL
 
-    * ¿Porque?
+    * ¿Por qué?
 
         * Protege la integridad de datos.
 
@@ -21,7 +21,7 @@ Para este proyecto utilizamos el stack de desarollo **PERN**.
 
 * Express
 
-    * ¿Porque?
+    * ¿Por qué?
 
         * Framework minimalista y flexible
 
@@ -33,7 +33,7 @@ Para este proyecto utilizamos el stack de desarollo **PERN**.
 
 * React
 
-    * ¿Porque?
+    * ¿Por qué?
 
         * Garantiza código estable.
 
@@ -43,15 +43,15 @@ Para este proyecto utilizamos el stack de desarollo **PERN**.
 
 * NodeJS
 
-    * Porque?
+    * ¿Por qué?
 
-        * Permite funciones event-driven y funciones asincronas.
+        * Permite funciones event-driven y funciones asíncronas.
 
-        * Rapido, escalable, y extensible.
+        * Rápido, escalable, y extensible.
 
 
 
-En el siguiente diagrama se puede visualizar la interaccion que existe entre cada uno de los componentes que integran este stack de tecnologias.
+En el siguiente diagrama se puede visualizar la interacción que existe entre cada uno de los componentes que integran este stack de tecnologías.
 
 ![](https://i.imgur.com/6OSVglL.png)
 
@@ -61,4 +61,4 @@ Adicionalmente, desde frontend utilizaremos las siguientes librerias de JavaScri
 * DataTables
 * Chart.js
 
-Las anteriores se utilizaran para poder generar y visualizar estadisticas dinamicamente de los datos que provienen del backend.
+Las anteriores se utilizaran para poder generar y visualizar estadísticas dinámicamente de los datos que provienen del backend.

@@ -17,4 +17,7 @@ Sistema de gestión para la administración de consultorios e información centr
 
 Disponible para su lectura [aquí](https://docs.google.com/document/d/1LoSu_uy-4VN08qOt4gDyJnyijW1apqUtgt81Q0IULgQ/edit?usp=sharing).
 
+# Horarios de Trabajo
+
+El equipo se reune de Lunes a Viernes a las 11 de la mañana para su daily meeting. La meeting tiene una duración de máximo 15 min.
 

@@ -25,7 +25,7 @@ Para la verificacion del cumpliemiento del estandar de codificación para así t
 Esta dependencia ya está dentro de la configuración del proyecto dentro del archivo `.eslintrc.js`. Si desea ajustar alguna de las reglas de estilo o la configuración general del linting se puede hacer en ese mismo archivo.
 
 Para ejecutar el linting manualmente, puede correr el comando:
-`npx eslint . --ext .js,.jsx,.ts,.tsx`
+`yarn lint`
 
 Sin embargo, se recomienda tener una herramienta en el editor de texto o en el IDE para correr esto de forma automática al agregar y editar código.
 

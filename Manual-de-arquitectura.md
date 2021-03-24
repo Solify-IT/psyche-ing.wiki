@@ -84,10 +84,15 @@ Haciendo esta comparativa y analizando los atributos de calidad necesarios para 
 
 ## Technology Stack
 
-El stack tecnologico que se utilizara actualmente en detalle se puede encontrar en la siguiente pagina:
+El stack tecnologico que se utilizara actualmente en detalle se puede encontrar en la siguiente página:
 
 [PSYCHE-ING Technology Stack](https://github.com/Solify-IT/psyche-ing/wiki/Technology-Stack)
 
+
+# Configuración de ambiente de desarrollo
+La guia para la Configuración de ambiente de desarrollo se puede encontrar en la siguiente página:
+
+[Configuración de ambiente de desarrollo](https://github.com/Solify-IT/psyche-ing/wiki/Configuraci%C3%B3n-de-ambiente-de-desarrollo)
 
 ## Referencias
 [Clean Coder Blog - The Clean Architecture](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)

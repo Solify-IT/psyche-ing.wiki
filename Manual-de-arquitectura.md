@@ -44,7 +44,7 @@ Donde las capas representadas por diferentes arriba a abajo son:
 ### Controllers y Presenters
 En la capa 3, se convertirán los datos de la forma mas conveniente utilizando el siguiente pipe:
 
-![](https://i.imgur.com/cPAJiOT.png)
+![](https://i.imgur.com/xh5ndJu.png)
 
 
 Para ver esto mas a detalle, se recomienda leer el siguiente artículo de controllers y presenters en Clean Architecture: 

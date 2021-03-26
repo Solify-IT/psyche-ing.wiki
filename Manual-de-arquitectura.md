@@ -122,3 +122,6 @@ Los comandos utilizados para este proyecto se pueden encontrar en la siguiente p
 [A Comparison of Single-Page and Multi-Page Applications](https://dzone.com/articles/the-comparison-of-single-page-and-multi-page-appli)
 
 [Implementing Clean Architecture - Of controllers and presenters](http://www.plainionist.net/Implementing-Clean-Architecture-Controller-Presenter/)
+
+[Documentacion de Reflux](https://github.com/reflux/refluxjs)
+

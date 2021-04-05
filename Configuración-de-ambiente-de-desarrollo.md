@@ -17,6 +17,28 @@ Ya que se instaló Yarn, podrá clonar el repositorio y tanto en backend como en
 
 dentro de la carpeta backend y frontend para poder así instalar todas las dependencias.
 
+## Variables de entorno
+Para manejar las variables de entorno tanto en frontend como backend que pueden cambiar dependiendo de donde se esta corriendo (Ejemplo: Dirección IP del backend) se utilizara archivos de configuración de entorno .env.
+
+En la raíz de cada proyecto (backend y frontend) se deberá crear un archivo llamado .env que debe incluir por lo menos lo siguiente:
+
+### Backend
+```
+DB_HOST=<tu_host_de_db> 
+
+DB_USER=<tu_usuario_de_db> 
+
+DB_PASS=<tu_contrasenia_de_db> 
+
+PORT=<port_de_backend> 
+```
+### Frontend
+De lado de frontend, es necesario que todas las variables de entorno empiecen con 'REACT_APP_' para que react registre estas variables exitosamente.
+
+```
+REACT_APP_API_URL=<ip_de_backend> 
+```
+
 ## Linting
 Para la verificacion del cumpliemiento del estandar de codificación para así tener mejor calidad, se utilizara la herramienta de linting ESlint para verificar que se esté cumpliendo con los estándares dados. Para este proyecto, se utilizará la guía de estilo de Airbnb:
 

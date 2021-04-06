@@ -24,13 +24,9 @@ En la raíz de cada proyecto (backend y frontend) se deberá crear un archivo ll
 
 ### Backend
 ```
-DB_HOST=<tu_host_de_db> 
-
+DB_NAME=<tu_host_de_db> 
 DB_USER=<tu_usuario_de_db> 
-
 DB_PASS=<tu_contrasenia_de_db> 
-
-PORT=<port_de_backend> 
 ```
 ### Frontend
 De lado de frontend, es necesario que todas las variables de entorno empiecen con 'REACT_APP_' para que react registre estas variables exitosamente.

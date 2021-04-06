@@ -39,6 +39,9 @@ Donde las capas representadas por diferentes arriba a abajo son:
 * Capa 2: Contiene reglas de negocio especificas de la aplicación. Encapsula e implementa los casos de uso del sistema. Esta capa no debe ser afectada por la base de datos, el UI, o el framework.
 * Capa 1: Contiente reglas de negocio de la empresa. En esta capa, se encontraran entidades que pueden ser objetos o estructuras de datos con funciones. Son los menos probables de cambiar cuando algo externo cambia.
 
+En la implementación del proyecto, se utiliza "decoradores" en los archivos de modelo de la capa 1 para poder así tener un ORM con TypeORM sin tener que repetir los modelos desde la capa de infraestructura (capa 4). Debido a que los decoradores son cosméticos, no afectan la estrategia de clean architecture. Si llegaramos a cambiar de estrategia para este "detalle" de implementación, solo se tendria que eliminar los decoradores en las entidades y las capas seguirán funcionando de forma normal.
+
+
 
 
 ### Controllers y Presenters
@@ -51,6 +54,10 @@ Para ver esto mas a detalle, se recomienda leer el siguiente artículo de contro
 
 [Implementing Clean Architecture - Of controllers and presenters](http://www.plainionist.net/Implementing-Clean-Architecture-Controller-Presenter/)
 
+## ORM
+Para facilitar el manejo de la base de datos decidimos utilizar un ORM que se comunicara con la base de datos de PostgreSQL. TypeORM es una buena herramienta que nos puede servir debido a la arquitectura por capas y la facilidad de implementación de esta misma. TypeORM se encargará del manejo de la base de datos. Para ver documentacion acerca de como manejar las conexiones de TypeORM, puede utilizar la [documentación oficial de TypeORM](https://typeorm.io/#/).
+
+Los archivos de migraciones, manejo del ORM, y otros relacionados se pueden encontrar en la capa de infraestructura (capa 4).
 
 ## Frontend
 ### Single Page Application

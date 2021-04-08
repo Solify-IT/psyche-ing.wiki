@@ -113,6 +113,14 @@ El stack tecnológico que se utiliza actualmente en detalle se puede encontrar e
 
 [PSYCHE-ING Technology Stack](https://github.com/Solify-IT/psyche-ing/wiki/Technology-Stack)
 
+# Autenticación
+Para la arquitectura de este sistema, se utilizaran tokens de seguridad al momento de hacer peticiones de frontend a backend. Debido a la sencillez de la generación y la seguridad que esta proporciona, utilizaremos JSON Web Tokens (JWT) para la arquitectura. Al momento de autenticarse con la base de datos desde backend, el backend sera el encargado de generar este token para poder asi regresarlo al frontend al momento de hacer login y posteriormente el frontend deberá guardar este token en cache para poder reutilizarlo y mantener la sesión.
+
+De esta forma, para cada petición de frontend a backend se pasaria el token y asi se aseguraría que el usuario esta autenticado exitosamente para hacer peticiones. Esta necesidad de generar un token aumenta la seguridad del sistema ya que evita que alguien acceda a un endpoint sin saber quien es en realidad.
+
+Una vista general se puede ver en el siguiente diagrama:
+![](https://i.imgur.com/bpMOAkz.png)
+
 
 # Configuración de ambiente de desarrollo
 La guia para la Configuración de ambiente de desarrollo se puede encontrar en la siguiente página:

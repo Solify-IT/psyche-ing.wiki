@@ -121,6 +121,11 @@ De esta forma, para cada petición de frontend a backend se pasaria el token y a
 Una vista general se puede ver en el siguiente diagrama:
 ![](https://i.imgur.com/bpMOAkz.png)
 
+Desde el lado de backend, se utilizara capas para procesar y verificar una petición de endpoint y para que el usuario este autenticado exitosamente.
+
+![](https://i.imgur.com/PXdQ32N.png)
+
+
 
 # Configuración de ambiente de desarrollo
 La guia para la Configuración de ambiente de desarrollo se puede encontrar en la siguiente página:

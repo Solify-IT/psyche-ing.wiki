@@ -16,5 +16,8 @@
 * [Comandos útiles](https://github.com/Solify-IT/psyche-ing/wiki/Comandos-%C3%BAtiles)
 * [Configuración de ambiente de desarrollo
 ](https://github.com/Solify-IT/psyche-ing/wiki/Configuraci%C3%B3n-de-ambiente-de-desarrollo)
+
+## Checklists
+* [SOOL-CL1](https://github.com/Solify-IT/psyche-ing/wiki/SOOL-CL1---Checklist-de-c%C3%B3digo)
 ## Medición de tiempos
 * [Reportes de medición de tiempos](https://drive.google.com/drive/u/0/folders/1x5GSr0rT1fAm1reE_fIjpbIv7zC9EXCa)

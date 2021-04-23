@@ -1,31 +1,31 @@
 - [ ] Arquitectura: 
     - [ ] Se cumple con la regla de dependencias por capas establecidas en el manual de arquitectura.
-    - [ ] Patrones de diseño son utilizados apropiadamente
+    - [ ] Patrones de diseño son utilizados apropiadamente.
 - [ ] Casos especiales y límites:
     - [ ] El programa está protegido de overflows, underflows, y condiciones fuera de límites.
     - [ ] Todos los "edge cases" o casos especiales son atendidos.
     - [ ] Todas las condiciones "imposibles" son absolutamente imposibles.
 - [ ] Uso funcional:
-    - [ ] Todos los endpoints están documentados en código o en algún documento
+    - [ ] Todos los endpoints están documentados en código o en algún documento.
     - [ ] Todas las implementaciones de abstracciones o interfaces están definidas.
 - [ ] Seguridad:
     - [ ] Todas las rutas privadas requieren autenticación.
-    - [ ] El programa no revela información confidencial
+    - [ ] El programa no revela información confidencial.
     - [ ] Llaves secretas son guardadas en variables de entorno y no en código.
 - [ ] Nombres:
     - [ ] Ningún nombre de variables, objetos, funciones, son una sola letra. Todos los nombres son claros y se explican solos.
     - [ ] El default export debe tener el mismo nombre del archivo en el que se encuentra escrito.
 - [ ] Estándares de código:
     - [ ] Todo el código debe estar en inglés con la única excepción de cadenas o información que sea visible por el socio formador.
-    - [ ] Se sigue el estándar [AirBnB](https://github.com/airbnb/javascript) y no existen errores de compilación por ESLint
+    - [ ] Se sigue el estándar [AirBnB](https://github.com/airbnb/javascript) y no existen errores de compilación por ESLint.
 - [ ] Manejo de errores:
     - [ ] Cuando se llama una función asíncrona, siempre manejar un posible error.
     - [ ] El backend regresa errores descriptivos y únicos.
     - [ ] El frontend maneja y regresa retroalimentación al recibir errores de backend.
 - [ ] Estilo:
-    - [ ] El frontend reutiliza componentes ya existentes con el mismo fin para cumplir con DRY
+    - [ ] El frontend reutiliza componentes ya existentes con el mismo fin para cumplir con DRY.
     - [ ] Los estilos son extendidos de un estilo base/padre y se ajustan localmente en la vista si es necesario.
-    - [ ] Se sigue la [guía de estilo](https://www.figma.com/file/zJ4JZFwS6uLnLNujAnkDtp/Guia-de-estilo?node-id=0%3A1)
+    - [ ] Se sigue la [guía de estilo](https://www.figma.com/file/zJ4JZFwS6uLnLNujAnkDtp/Guia-de-estilo?node-id=0%3A1).
 - [ ] Ortografía:
     - [ ] No existen errores ortográficos o gramaticales en las partes visibles por el socio formador.
 - [ ] Testing:

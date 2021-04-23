@@ -19,7 +19,6 @@
 - [ ] Estándares de código:
     - [ ] Todo el código debe estar en inglés con la única excepción de cadenas o información que sea visible por el socio formador.
     - [ ] Se sigue el estándar [AirBnB](https://github.com/airbnb/javascript) y no existen errores de compilación por ESLint
-    - [ ] NO se desactivan reglas de ESLint en líneas de código o en archivos específicos. Si se desea desactivar una regla de ESlint se debe validar con el equipo y agregar esta misma regla a la definición de reglas deshabilitadas globales de ESlint.
 - [ ] Manejo de errores:
     - [ ] Cuando se llama una función asíncrona, siempre manejar un posible error.
     - [ ] El backend regresa errores descriptivos y únicos.

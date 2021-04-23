@@ -18,6 +18,7 @@
 - [ ] Estándares de código:
     - [ ] Todo el código debe estar en inglés con la única excepción de cadenas o información que sea visible por el socio formador.
     - [ ] Se sigue el estándar [AirBnB](https://github.com/airbnb/javascript) y no existen errores de compilación por ESLint.
+    - [ ] Todo los archivos son de tipo TypeScript para mantener consistencia.
 - [ ] Manejo de errores:
     - [ ] Cuando se llama una función asíncrona, siempre manejar un posible error.
     - [ ] El backend regresa errores descriptivos y únicos.

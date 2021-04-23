@@ -1,7 +1,6 @@
 - [ ] Arquitectura: 
     - [ ] Se cumple con la regla de dependencias por capas establecidas en el manual de arquitectura.
     - [ ] Patrones de diseño son utilizados apropiadamente
-    - [ ] Se utiliza inyección de dependencias con dependencias de niveles superiores en los patrones de capas.
 - [ ] Casos especiales y límites:
     - [ ] El programa está protegido de overflows, underflows, y condiciones fuera de límites.
     - [ ] Todos los "edge cases" o casos especiales son atendidos.

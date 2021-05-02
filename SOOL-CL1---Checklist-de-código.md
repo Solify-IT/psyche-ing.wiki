@@ -27,6 +27,7 @@
     - [ ] El frontend reutiliza componentes ya existentes con el mismo fin para cumplir con DRY.
     - [ ] Los estilos son extendidos de un estilo base/padre y se ajustan localmente en la vista si es necesario.
     - [ ] Se sigue la [guía de estilo](https://www.figma.com/file/zJ4JZFwS6uLnLNujAnkDtp/Guia-de-estilo?node-id=0%3A1).
+    - [ ] El frontend muestra retroalimentacion de que se están cargando o subiendo datos durante una llamada asíncrona.
 - [ ] Ortografía:
     - [ ] No existen errores ortográficos o gramaticales en las partes visibles por el socio formador.
 - [ ] Testing:

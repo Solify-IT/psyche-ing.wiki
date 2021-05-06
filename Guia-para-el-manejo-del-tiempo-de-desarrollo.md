@@ -34,5 +34,5 @@ Duración del intervalo de Pomodoro = 25 minutos
 Al terminar una tarea, se puede utilizar el número de pomodoros realizados para terminar esa tarea como base. Con hacer la multiplicación adecuada se podría obtener el costo real de esa tarea.
 
 ## Referencias
-[Aplicación web recomendada para medir Pomodoros](https://pomofocus.io/)
-[Wikipedia de Pomodoro](https://es.wikipedia.org/wiki/T%C3%A9cnica_Pomodoro)
+* [Aplicación web recomendada para medir Pomodoros](https://pomofocus.io/)
+* [Wikipedia de Pomodoro](https://es.wikipedia.org/wiki/T%C3%A9cnica_Pomodoro)

@@ -25,12 +25,12 @@
     <tr>
      <td rowspan=2> Análisis </td>
      <td> Platicar en pareja sobre la posible solución a la US </td>
-     <td> Pareja de Miembros </td>
-     <td> PP 2.5 </td>
+     <td> Team Members </td>
+     <td> PP 2.5, TS 1.1 </td>
     </tr>
     <tr>
      <td> Definir el algoritmo y validar que la solución sea correcta </td>
-     <td> Pareja de Miembros </td>
+     <td> Team Members </td>
      <td> PP 2.4, TS 1.1 </td>
     </tr>
     <tr>

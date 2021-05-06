@@ -1,6 +1,7 @@
 # Wiki
 * [Home](https://github.com/Solify-IT/psyche/wiki)
 * [Forma de trabajo](https://github.com/Solify-IT/psyche-ing/wiki/Forma-de-trabajo)
+
 ## Fase de Inicio
 * [Checklist fase de inicio](https://github.com/Solify-IT/psyche-ing/wiki/Checklist-fase-de-inicio)
 * [Estrategia técnica inicial](https://github.com/Solify-IT/psyche-ing/wiki/Estrategia-t%C3%A9cnica-inicial)
@@ -8,7 +9,9 @@
 * [Definición inicial de requerimientos](https://docs.google.com/document/d/1L-iV79-QNYOumoJCyup9qN569yr97QwGFLj_LvuknPc/edit)
 * [Riesgos](https://github.com/Solify-IT/psyche-ing/wiki/Riesgos)
 
-
+## Guias
+* [Guia para el manejo del tiempo de desarrollo
+](https://github.com/Solify-IT/psyche-ing/wiki/Guia-para-el-manejo-del-tiempo-de-desarrollo)
 ## Arquitectura
 * [Technology Stack](https://github.com/Solify-IT/psyche/wiki/Technology-Stack)
 * [Manual de arquitectura](https://github.com/Solify-IT/psyche-ing/wiki/Manual-de-arquitectura)

@@ -26,12 +26,12 @@
      <td rowspan=2> Análisis </td>
      <td> Platicar en pareja sobre la posible solución a la US </td>
      <td> Team Members </td>
-     <td> PP 2.5, TS 1.1 </td>
+     <td> TS 1.1 </td>
     </tr>
     <tr>
      <td> Definir el algoritmo y validar que la solución sea correcta </td>
      <td> Team Members </td>
-     <td> PP 2.4, TS 1.1 </td>
+     <td> TS 1.1 </td>
     </tr>
     <tr>
      <td rowspan=4> Ejecución </td>
@@ -58,7 +58,7 @@
      <td> Rotación </td>
      <td> Se intercambian los papeles, ahora uno programa y el otro observa </td>
      <td> Team Member</td>
-     <td> PP 2.5, TS 3.1 </td>
+     <td> TS 3.1 </td>
     </tr>
 
   </tbody>

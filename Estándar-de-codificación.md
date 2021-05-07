@@ -224,7 +224,10 @@ export default App;
 
 En en el ejemplo anterior, se define la variable que tendrá un estado `greeting`. Esta variable (explícitamente declarada como un string) será cambiada por la función `setGreeting` generada por la función useState. Al llamar `setGreeting`, se cambiará el estado de `greeting` y esto provocará que el componente sea `dibujado` de nuevo. La función `useState` recibe como parámetro un valor inicial para la variable que representa un estado.
 
-Por ultimo, tenemos la función `handleChange`. Esta función que recibe un evento DOM llamara a la función `setGreeting` con un valor especifico. En este caso, utiliza el valor del input del evento pasado.
+Por último, tenemos la función `handleChange`. Esta función que recibe un evento DOM llamara a la función `setGreeting` con un valor específico. En este caso, utiliza el valor del input del evento pasado.
+
+### Nota importante
+El cambio de estado es una función asíncrona. Por lo tanto, puede ocurrir que si se desea acceder a una variable está aun no sea actualizada. Esto puede pasar cuando queremos imprimir alguna variable de estado. Internamente si se está actualizado correctamente la variable, pero puede parecer que no lo está o que tiene un "delay" al momento de imprimir.
 
 ## Carga de datos asíncronas en React
 

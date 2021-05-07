@@ -20,6 +20,7 @@ Muchas veces los bloqueos mentales aparecen por estrés o exceso de pensamiento,
 3. Exhalar lentamente en cada respiración
 4. Regresar a trabajar
 
+## Ejercicios
 Si los ejercicios de respiración no son suficientes para aliviar el estrés y bloque mental se recomienda tomar otra acciones, como el ejercicio, el ejercicio crea un flujo de sangre que ayuda a mejorar el funcionamiento cerebral, se recomienda:
 1. Dejar la computadora y reposar por 5 minutos antes de salir
 2. Salir al aire libre y respirar profundamente 3 veces
@@ -27,6 +28,7 @@ Si los ejercicios de respiración no son suficientes para aliviar el estrés y b
 4. Si no requieres hacer un paseo, otra opción es realizar ejercicio de estiramiento al aire libre por 10 minutos 
 5. Regresar a trabajar
 
+## Actividades recreativas
 Otra opción muy útil es encontrar una actividad que sea de tu agrado y realizarla por 10 o 20 minutos, pueden ser actividades como:
 * Escuchar música
 * Leer

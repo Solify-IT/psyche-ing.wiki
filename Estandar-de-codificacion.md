@@ -298,6 +298,6 @@ De esta forma, podemos crear nuevas instancias de la interfaz Form localmente, o
 
 ## Referencias
 * https://www.robinwieruch.de/react-function-component
-* https://www.freecodecamp.org/news/functional-components-vs-class-components-in-react/#:~:text=Functional%20components%20are%20basic%20JavaScript,mainly%20responsible%20for%20rendering%20UI.
+* https://www.freecodecamp.org/news/functional-components-vs-class-components-in-react/#:~:text=Functional%20components%20are%20basic%20JavaScript,mainly%20responsible%20for%20rendering%20UI
 * https://www.typescriptlang.org/docs/handbook/declaration-files/do-s-and-don-ts.html
 

@@ -301,6 +301,35 @@ export default interface Form {
 ```
 De esta forma, podemos crear nuevas instancias de la interfaz Form localmente, o dinámicamente desde los datos obtenidos en llamadas de backend. Las variables que terminan con un `?` son variables que pueden ser nulos y no es obligatorio que se tengan que implementar.
 
+## URLs
+### Backend
+Para mantener una consistencia en los endpoints de backend, se deberá seguir el formato camelCase para los urls.
+
+#### Ejemplos:
+* `/records/:id/patientForms`
+* `/patients`
+
+La acción que se hará con el endpoint será determinada por el tipo de petición HTTP.
+| Tipo de petición | Acción |
+| -- | -- |
+| GET | Obtener o consultar |
+| POST | Registrar o crear |
+| PATCH | Modificar |
+| DELETE |Borrar |
+
+Si se desea tener un parámetro en la url del endpoint, esta variable debe tener el prefijo `:`. El tipo de esta variable será convertido después de pasar el objeto de parámetros. Se puede utilizar Regex para generar estas urls.
+
+### Frontend
+Para las urls internas de frontend, se deberá seguir kebab-case. 
+Si se desea tener un parámetro en la url del endpoint, esta variable debe tener el prefijo `:`.
+Se puede utilizar Regex para generar estas urls. Estas urls deben ser una excepción y estar en español ya que estas seran vistas por el cliente.
+
+#### Ejemplos
+* `/expediente/:id(\d+)/encuestas/:formId(\d+)`
+* `/dashboard-area`
+* `/dashboard-atencion-psicologica`
+* `/register-patient/:area/:group`
+
 ## Referencias
 * https://www.robinwieruch.de/react-function-component
 * https://www.freecodecamp.org/news/functional-components-vs-class-components-in-react/#:~:text=Functional%20components%20are%20basic%20JavaScript,mainly%20responsible%20for%20rendering%20UI

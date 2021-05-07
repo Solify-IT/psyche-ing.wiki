@@ -18,6 +18,7 @@
 * [Comandos útiles](https://github.com/Solify-IT/psyche-ing/wiki/Comandos-%C3%BAtiles)
 * [Configuración de ambiente de desarrollo
 ](https://github.com/Solify-IT/psyche-ing/wiki/Configuraci%C3%B3n-de-ambiente-de-desarrollo)
+* [Estándar de codificación](https://github.com/Solify-IT/psyche-ing/wiki/Est%C3%A1ndar-de-codificaci%C3%B3n)
 
 ## Checklists
 * [SOOL-CL1 Checklist de código](https://github.com/Solify-IT/psyche-ing/wiki/SOOL-CL1---Checklist-de-c%C3%B3digo)

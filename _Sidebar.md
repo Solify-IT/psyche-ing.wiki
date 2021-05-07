@@ -21,8 +21,6 @@
 
 ## Checklists
 * [SOOL-CL1 Checklist de código](https://github.com/Solify-IT/psyche-ing/wiki/SOOL-CL1---Checklist-de-c%C3%B3digo)
-## Medición de tiempos
-* [Reportes de medición de tiempos](https://drive.google.com/drive/u/0/folders/1x5GSr0rT1fAm1reE_fIjpbIv7zC9EXCa)
 
 # Diseño
 * [Guía de estilo](https://www.figma.com/file/zJ4JZFwS6uLnLNujAnkDtp/Guia-de-estilo?node-id=0%3A1)

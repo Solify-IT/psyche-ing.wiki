@@ -47,8 +47,7 @@ Para hacer importaciones más limpias y más rápidas, se deben usar importacion
 ## Pruebas
 Los archivos de prueba deberán ser nombrados con el nombre del archivo que será probado por el mismo test y con el sufijo ".test" y dentro de la carpeta del tipo de componente que se probara.
 
-## Utilidades
-Cualquier función o clase que pueda ser reutilizada por diferentes archivos deberá ser colocada en la carpeta `utils`. Una vez creada en esta carpeta, se recomienda crear pruebas unitarias de estas funciones para verificar su funcionalidad correcta en las pruebas de regresión.
+
 
 ### Ejemplos
 | Archivo o función a probar | Nombre de test |
@@ -60,6 +59,9 @@ Cualquier función o clase que pueda ser reutilizada por diferentes archivos deb
 
 La prueba debe cubrir todas las funciones dentro del archivo evaluado o la gran mayoría.
 
+
+## Utilidades
+Cualquier función o clase que pueda ser reutilizada por diferentes archivos deberá ser colocada en la carpeta `utils`. Una vez creada en esta carpeta, se recomienda crear pruebas unitarias de estas funciones para verificar su funcionalidad correcta en las pruebas de regresión.
 ### Documentación
 
 Si la función no se explica por sí sola, se recomienda documentar la función utilizando [JSDoc](https://devhints.io/jsdoc)

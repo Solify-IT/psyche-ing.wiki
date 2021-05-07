@@ -26,3 +26,6 @@
 
 # Diseño
 * [Guía de estilo](https://www.figma.com/file/zJ4JZFwS6uLnLNujAnkDtp/Guia-de-estilo?node-id=0%3A1)
+
+## Métricas
+* [Repositorio de métricas ](https://docs.google.com/spreadsheets/d/1MVEE5b19y5CxzQJxFSf31RyKIn8mhyHfYt4_y15_M5A/edit#gid=616715226)

@@ -13,7 +13,7 @@
 * [SOOL-G01 Guia para el manejo del tiempo de desarrollo
 ](https://github.com/Solify-IT/psyche-ing/wiki/G01-Guia-para-el-manejo-del-tiempo-de-desarrollo)
 * [SOOL-G02 Comunicar un cambio en la base de datos](https://github.com/Solify-IT/psyche-ing/wiki/G02-Comunicar-un-cambio-en-la-base-de-datos)
-
+* [SOOL-G03 Guía para tratar bloqueos de código](https://github.com/Solify-IT/psyche-ing/wiki/G03-Gu%C3%ADa-para-tratar-bloqueos-de-c%C3%B3digo)
 ## Arquitectura
 * [Technology Stack](https://github.com/Solify-IT/psyche/wiki/Technology-Stack)
 * [Manual de arquitectura](https://github.com/Solify-IT/psyche-ing/wiki/Manual-de-arquitectura)

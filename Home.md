@@ -10,7 +10,8 @@ Sistema de gestión para la administración de consultorios e información centr
 
 # Objetivos del proyecto
 * Generar reportes estadísticos en máximo 5 minutos
-* Reducir el número de consultorios no utilizados a un 30%
+* Reducir el número de consultorios no utilizados en un 30%
+* Centralizar la información para la generación de los formatos electrónicos garantizando la obtención de la información necesaria para el seguimiento de pacientes.
 
 # Identidad del equipo
 

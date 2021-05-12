@@ -9,7 +9,7 @@
 * [Definición inicial de requerimientos](https://docs.google.com/document/d/1L-iV79-QNYOumoJCyup9qN569yr97QwGFLj_LvuknPc/edit)
 * [Riesgos](https://github.com/Solify-IT/psyche-ing/wiki/Riesgos)
 
-## Guias
+## Guías
 * [SOOL-G01 Guia para el manejo del tiempo de desarrollo
 ](https://github.com/Solify-IT/psyche-ing/wiki/G01-Guia-para-el-manejo-del-tiempo-de-desarrollo)
 * [SOOL-G02 Comunicar un cambio en la base de datos](https://github.com/Solify-IT/psyche-ing/wiki/G02-Comunicar-un-cambio-en-la-base-de-datos)
@@ -22,10 +22,10 @@
 ](https://github.com/Solify-IT/psyche-ing/wiki/Configuraci%C3%B3n-de-ambiente-de-desarrollo)
 * [Estándar de codificación](https://github.com/Solify-IT/psyche-ing/wiki/Est%C3%A1ndar-de-codificaci%C3%B3n)
 * [Manejo de estilo en React](https://github.com/Solify-IT/psyche-ing/wiki/Manejo-de-estilo-en-React)
-* (https://github.com/Solify-IT/psyche-ing/wiki/Comunicacion-con-backend-desde-frontend)
-## Checklists
 * [Comunicación con backend desde frontend
-][SOOL-CL1 Checklist de código](https://github.com/Solify-IT/psyche-ing/wiki/SOOL-CL1---Checklist-de-c%C3%B3digo)
+](https://github.com/Solify-IT/psyche-ing/wiki/Comunicacion-con-backend-desde-frontend)
+## Checklists
+* [SOOL-CL1 Checklist de código](https://github.com/Solify-IT/psyche-ing/wiki/SOOL-CL1---Checklist-de-c%C3%B3digo)
 
 # Diseño
 * [Guía de estilo](https://www.figma.com/file/zJ4JZFwS6uLnLNujAnkDtp/Guia-de-estilo?node-id=0%3A1)

@@ -85,27 +85,8 @@ En la siguiente imagen se puede ver la comparacion:
 * Mas susceptible a Cross-Site Scripting (XSS) attacks
 * Requiere de JavaScript activado
 
-#### ¿Cual se usara?
+#### ¿Cual se usará?
 Haciendo esta comparativa y analizando los atributos de calidad necesarios para este sistema, **se ha decidido utilizar Single Page Application** ya que esta cumple con los atributos de Usability y Modifiability. El único atributo que puede ser afectado por esta decisión es Security. Para esto, es sumamente importante tener validaciones desde el lado del servidor.
-
-
-
-### Manejo de estados y almacenamiento
-Considerando que utilizaremos React para el frontend y las necesidad de tener un almacenamiento de datos locales y de estado optamos por utilizar la arquitectura de Reflux. Reflux es una arquitectura de flujo de datos unidireccional inspirado por React Flux. Además, Reflux es una librería nativa de React que podemos implementar sin tener que hacer muchos cambios.
-
-Considerando estas propiedades, la propuesta de arquitectura de frontend sería la siguiente:
-![](https://i.imgur.com/JMQhmGE.png)
-
-Donde:
-* views / components: Los bloques de interfaz gráfica que iniciaran el flujo de información.
-* api layer: Capa encargada de hacer las comunicaciones con el backend u otros servicios externos.
-* controllers: Son utilizados si es necesario comunicarse con la capa de api antes de llamar a una acción.
-* actions: Funciones encargados de ejecutar llamadas para el almacenamiento local. Estas acciones pueden ser llamadas desde controladores, o directamente desde views / components si no es necesario comunicarse con API.
-* store: Almacena el estado de varios componentes de la aplicación así como otros relevantes que deben persistir durante el ciclo de vida SPA. Los views/ components escuchan a este almacenamiento de una forma parecido al patrón de arquitectura publish/subscribe.
-
-La ventaja de este acercamiento es que se puede hacer testing independientemente de los views / components y la API. El bloque de views / components sería reemplazado por pruebas y se simulará las llamadas a controllers, actions, y se probaría que los datos locales se cambian como se esperan.
-
-![](https://i.imgur.com/0mWtqVv.png)
 
 ## Technology Stack
 

@@ -23,7 +23,7 @@
 * [Estándar de codificación](https://github.com/Solify-IT/psyche-ing/wiki/Est%C3%A1ndar-de-codificaci%C3%B3n)
 * [Manejo de estilo en React](https://github.com/Solify-IT/psyche-ing/wiki/Manejo-de-estilo-en-React)
 * [Comunicación con backend desde frontend
-](https://github.com/Solify-IT/psyche-ing/wiki/Comunicacion-con-backend-desde-frontend)
+](https://github.com/Solify-IT/psyche-ing/wiki/Comunicaci%C3%B3n-con-backend-desde-frontend)
 ## Checklists
 * [SOOL-CL1 Checklist de código](https://github.com/Solify-IT/psyche-ing/wiki/SOOL-CL1---Checklist-de-c%C3%B3digo)
 

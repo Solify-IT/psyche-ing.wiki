@@ -88,6 +88,39 @@ En la siguiente imagen se puede ver la comparacion:
 #### ¿Cual se usará?
 Haciendo esta comparativa y analizando los atributos de calidad necesarios para este sistema, **se ha decidido utilizar Single Page Application** ya que esta cumple con los atributos de Usability y Modifiability. El único atributo que puede ser afectado por esta decisión es Security. Para esto, es sumamente importante tener validaciones desde el lado del servidor.
 
+
+## Estructura de Archivos 
+El proyecto está estructurado por una agrupación por tipo de archivo, la cual básicamente consiste en conjuntar archivos similares.
+Así luce el árbol de directorios y carpetas:
+
+**![](https://lh4.googleusercontent.com/_G_yFs0XpU4m9LmK6yNpTH7bICnlgMdwAXy5vaKRSMi5aYmH57ge1B51rWppQBD4NTuyXWs2mzBL-D65gapySbpK4pF62iU1PGnD_O-6Oe8wV5vsofxc05WNSthmRaLk48k9jy66)**
+En los archivos dentro de la carpeta “public” encontramos el archivo “index.html” con la estructura mínima de la aplicación y div identificado como “root” en el cual se insertarán todos nuestros módulos.
+
+  
+
+En la carpeta de imágenes se almacenarán aquellas que serán utilizadas a lo largo del proyecto.
+
+  
+
+Más tarde tenemos la carpeta “src” donde encontramos “index.tsx” el “main” de nuestra aplicación en React. En este se importa React, el React-dom (ya que trabajamos en entorno web) y los existentes de nuestra aplicación. También aquí es donde se inyecta el contenido en el div “root”.
+
+Breve descripción del contenido de la carpeta “src”:
+-   api:
+	- Se contienen las funciones que hacen las peticiones al back.
+-   components:
+	- Se conjunta de carpetas específicas para cada tipo de componente del proyecto.
+-   interfaces:
+	- Se almacenan el conjunto de interfaces en las que se definen los atributos que necesitan.
+-   test: 
+	- Se incluyen todas las pruebas necesarias a realizar en front.
+-   utils:
+	- Se integran funciones específicas que pueden ser utilizadas en cualquier parte del proyecto.
+-   views:
+	- Se contienen todas las vistas necesarias para cada ventana del proyecto.
+    
+Por último en la raíz de front, encontramos el archivo router en donde se declaran todas las rutas para en front. Así como también los archivos de css de raíz para utilizar a lo largo del proyecto.
+
+
 ## Technology Stack
 
 El stack tecnológico que se utiliza actualmente en detalle se puede encontrar en la siguiente página:
@@ -108,6 +141,7 @@ Desde el lado de backend, se utilizara capas para procesar y verificar una petic
 
 
 
+
 # Configuración de ambiente de desarrollo
 La guia para la Configuración de ambiente de desarrollo se puede encontrar en la siguiente página:
 
@@ -125,4 +159,3 @@ Los comandos utilizados para este proyecto se pueden encontrar en la siguiente p
 [Implementing Clean Architecture - Of controllers and presenters](http://www.plainionist.net/Implementing-Clean-Architecture-Controller-Presenter/)
 
 [Documentacion de Reflux](https://github.com/reflux/refluxjs)
-

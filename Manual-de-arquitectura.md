@@ -94,6 +94,7 @@ El proyecto está estructurado por una agrupación por tipo de archivo, la cual 
 Así luce el árbol de directorios y carpetas:
 
 **![](https://lh4.googleusercontent.com/_G_yFs0XpU4m9LmK6yNpTH7bICnlgMdwAXy5vaKRSMi5aYmH57ge1B51rWppQBD4NTuyXWs2mzBL-D65gapySbpK4pF62iU1PGnD_O-6Oe8wV5vsofxc05WNSthmRaLk48k9jy66)**
+
 En los archivos dentro de la carpeta “public” encontramos el archivo “index.html” con la estructura mínima de la aplicación y div identificado como “root” en el cual se insertarán todos nuestros módulos.
 
   
